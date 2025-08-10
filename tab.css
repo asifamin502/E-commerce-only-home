@@ -1,0 +1,101 @@
+.nav1 > ul{
+    
+   left: 17%;
+   gap: 8%;
+    
+   
+    
+    
+}
+
+.nav1 > ul > li > a > img{
+   
+    left: 180%;
+  
+}
+
+.nav2 > ul > li > img{
+   top: 65%;
+}
+
+.nav2 .name{
+    top: 65%;
+    left: 16%;
+    
+}
+
+
+
+.nav2 .cartimg > a{
+    
+    left: 64%;
+    top: 60%;
+    
+}
+
+.nav2 .carthead > a {
+    left: 63%;
+    top: 69%;
+    font-size: 1.2rem;
+}
+
+.bannertitle{
+    
+    font-size: 1.5rem;
+    
+    margin-top: 12%;
+    
+    
+}
+
+.inbannercard{
+    padding-top: 6%;
+    
+    
+}
+
+.support > p{
+    
+    left: 10%;
+  
+    
+
+}
+
+.payment > p{
+    left: 8%;
+    
+
+}
+
+.sortingsearching{
+    bottom: 820px;
+    left: 30px;
+}
+
+.sorting{
+   
+    top: -18px;
+}
+
+
+
+.products{
+  display: flex;
+  flex-direction: column;
+  bottom: 800px;
+  left: 30%;
+  
+
+}
+
+
+.product{
+   
+   width: 50%;
+    height: 35vh;
+    
+   
+  
+   
+}

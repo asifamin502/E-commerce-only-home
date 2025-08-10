@@ -1,0 +1,14 @@
+.nav1 > ul{
+   
+    gap: 20%;
+
+    right: 50%;
+   
+    
+}
+
+.nav1 > ul > li > a > img{
+    
+    left: 210%;
+    
+}
